@@ -1,0 +1,20 @@
+/* Write your CSS here */
+.para {
+  font-size: 20px;
+  color: #000000;
+}
+.list-container {
+  display: flex;
+  justify-content: space-between;
+}
+.button {
+  font-size: 16px;
+  color: #ff0b37;
+  border-width: 2px;
+  border-radius: 10px;
+  background-color: transparent;
+  height: 30px;
+  width: 100px;
+  padding: 10px;
+  border-color: #ff0b37;
+}
